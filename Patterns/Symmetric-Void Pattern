@@ -10,9 +10,8 @@
 **********
 
 n = int(input())
-for i in range(-n,n+1):
+for i in range(-n, n + 1):
     if i!=0:
-        print('*'*abs(i),end='')
-        print(' '*2*(n-abs(i)),end='')
-        print('*'*abs(i))
-    
+        stars = abs(i)
+        spaces = " " * (2 * (n - stars))
+        print("*" * stars + spaces + "*" * stars)
