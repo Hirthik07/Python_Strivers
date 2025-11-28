@@ -1,0 +1,15 @@
+*        *
+**      **
+***    ***
+****  ****
+**********
+****  ****
+***    ***
+**      **
+*        *
+
+n = int(input())
+for i in range(-n+1, n):
+    star='*'*(n-abs(i))
+    space=' '*(2*abs(i))
+    print(star+space+star)
