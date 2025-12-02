@@ -1,0 +1,32 @@
+1) To check for prime number or not for the given input
+
+n = int(input())
+if n <= 1:
+    print("Not Prime")
+elif n <= 3:
+    print("Prime")
+elif n % 2 == 0 or n % 3 == 0:
+    print("Not Prime")
+else:
+    i = 5
+    prime = True
+    while i * i <= n:
+        if n % i == 0 or n % (i + 2) == 0:
+            prime = False
+            break
+        i += 6
+    print("Prime" if prime else "Not Prime")
+
+
+2) To list number of prime number until the given input
+
+n = int(input())
+
+for num in range(2, n + 1):
+    is_prime = True
+    for i in range(2, int(num**0.5) + 1):
+        if num % i == 0:
+            is_prime = False
+            break
+    if is_prime:
+        print(num, end=" ")
