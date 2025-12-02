@@ -1,0 +1,13 @@
+Write a program to check whether a given number is an Armstrong number or not.
+
+n = int(input())
+l = len(str(n))
+p = 0
+onum = n
+
+while n>0:
+    a=n%10
+    p+=a**l
+    n//=10
+    
+print(p==onum)
