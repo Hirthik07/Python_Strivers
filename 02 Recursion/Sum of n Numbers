@@ -1,0 +1,10 @@
+Given an integer N, return the sum of first N natural numbers. Try to solve this using recursion.
+
+n = int(input())
+def sum_up_to(x, total):
+    if x > n:            
+        print(total)
+        return
+    sum_up_to(x + 1, total + x)  
+
+sum_up_to(1, 0) 
