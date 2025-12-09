@@ -1,0 +1,31 @@
+For Integers :
+
+
+n = int(input())
+arr = list(map(int, input().split()))
+hash_arr = [0] * 13
+
+for i in range(n):
+    hash_arr[arr[i]] += 1
+
+q = int(input())
+while q > 0:
+    number = int(input())
+    print(hash_arr[number])
+    q -= 1
+
+For Charaters :
+
+
+n = input()
+freq = [0] * 256   # 0 to 255
+
+for ch in n:
+    freq[ord(ch)] += 1
+
+q = int(input())
+
+while q > 0:
+    a = input()
+    print(freq[ord(a)])
+    q -= 1
