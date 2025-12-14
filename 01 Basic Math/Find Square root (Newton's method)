@@ -1,0 +1,9 @@
+Find square root of a number ' x '
+
+def sqrt_newton(x):
+    r = x
+    while r * r > x:
+        r = (r + x // r) // 2
+    return r
+a = int(input())
+print ( sqrt_newton(a) )
