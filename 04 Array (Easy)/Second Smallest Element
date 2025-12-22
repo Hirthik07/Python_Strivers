@@ -1,0 +1,20 @@
+def second_smallest(arr):
+    # Edge case: less than 2 elements
+    if len(arr) < 2:
+        return -1
+
+    smallest = arr[0]
+    ssmallest = float('inf')
+
+    for x in arr[1:]:
+        if x < smallest:
+            ssmallest = smallest
+            smallest = x
+        elif x > smallest and x < ssmallest:
+            ssmallest = x
+
+    # Edge case: no second smallest found
+    if ssmallest == float('inf'):
+        return -1
+
+    return ssmallest
