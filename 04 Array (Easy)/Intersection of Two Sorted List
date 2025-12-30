@@ -1,0 +1,19 @@
+Intersection of Two Sorted List
+
+a = list(map(int, input().split()))
+b = list(map(int, input().split()))
+
+i = j = 0
+res = []
+
+while i < len(a) and j < len(b):
+    if a[i] < b[j]:
+        i += 1
+    elif a[i] > b[j]:
+        j += 1
+    else:
+        res.append(a[i])
+        i += 1
+        j += 1
+
+print(res)
