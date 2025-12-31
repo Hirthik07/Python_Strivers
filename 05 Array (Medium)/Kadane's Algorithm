@@ -1,0 +1,12 @@
+nums = list(map(int, input().split()))
+
+s = 0
+m = nums[0]
+
+for x in nums:
+    s += x
+    m = max(m, s)
+    if s < 0:
+        s = 0
+
+print(m)
